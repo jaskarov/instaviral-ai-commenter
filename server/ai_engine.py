@@ -1,6 +1,6 @@
 import re
 import random
-from typing import Dict, Any, List, Tuple
+from typing import Dict, Any, Optional, Tuple
 
 class InstaViralAIEngine:
     def __init__(self, brand_name: str = "Jasper Brand", default_price: str = "250,000 so'm"):
@@ -63,7 +63,7 @@ class InstaViralAIEngine:
 
         return "GENERAL_INQUIRY", "NEUTRAL", 0.75
 
-    def generate_reply(self, comment_text: str, username: str = "aziz_foydalanuvchi", custom_rules: Dict[str, str] = None) -> Dict[str, Any]:
+    def generate_reply(self, comment_text: str, username: str = "aziz_foydalanuvchi", custom_rules: Optional[Dict[str, str]] = None) -> Dict[str, Any]:
         intent, sentiment, confidence = self.classify_intent_and_sentiment(comment_text)
 
         price_val = (custom_rules or {}).get("price", self.default_price)

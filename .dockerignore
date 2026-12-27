@@ -1,0 +1,12 @@
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+.git
+.gitignore
+tests/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
